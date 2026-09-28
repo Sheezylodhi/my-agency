@@ -89,7 +89,7 @@ export function FAQ() {
         {/* HEADER */}
         <div className="max-w-2xl space-y-4">
           <p className="font-mono text-xs tracking-[0.4em] text-blue-400 uppercase">
-            KNOWLEDGE BASE // FAQ
+            KNOWLEDGE BASE / FAQ
           </p>
           <h2 id="faq-heading" className="text-3xl lg:text-5xl font-extrabold tracking-tight text-white">
             Frequently Asked Questions
@@ -122,7 +122,7 @@ export function FAQ() {
                 >
                   <div className="space-y-1 pr-4">
                     <span className="font-mono text-[10px] text-blue-400 tracking-widest block">
-                      0{index + 1} // {faq.category}
+                      0{index + 1} / {faq.category}
                     </span>
                     <span className={`text-base lg:text-lg font-semibold block transition-colors ${
                       isActive ? "text-white" : "text-slate-300 group-hover:text-white"
@@ -150,7 +150,7 @@ export function FAQ() {
               
               <div className="relative z-10 space-y-6">
                 <div className="flex justify-between items-center border-b border-white/10 pb-4 font-mono text-xs text-slate-400">
-                  <span>RESPONSE // {activeFaq.category.toUpperCase()}</span>
+                  <span>RESPONSE / {activeFaq.category.toUpperCase()}</span>
                   <span className="text-blue-400 font-semibold">Active Index</span>
                 </div>
 
@@ -177,7 +177,7 @@ export function FAQ() {
               </div>
 
               <div className="relative z-10 pt-8 mt-8 border-t border-white/10 flex items-center justify-between font-mono text-xs text-slate-400">
-                <span>WEBMASH LABS // EXPERTISE</span>
+                <span>WEBMASH LABS / EXPERTISE</span>
                 <span className="text-emerald-400 font-semibold">Verified Q&amp;A</span>
               </div>
             </div>

@@ -129,10 +129,69 @@ export default function Navbar() {
         }
       `}</style>
 
+      {/* TOP CONTACT BAR */}
+<div className="fixed top-0 left-0 z-[110] w-full border-b border-white/[0.08] bg-white/90 backdrop-blur-xl">
+  <div className="mx-auto flex min-h-[44px] max-w-[1400px] items-center justify-between px-4 sm:px-8 lg:px-10">
+
+    {/* Left - Availability */}
+    <div className="flex items-center gap-2.5 min-w-0">
+      <span className="relative flex h-2 w-2 shrink-0">
+        <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-60" />
+        <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
+      </span>
+
+      <span className="text-[14px] sm:text-[12px] font-medium tracking-[-0.01em] text-[#070A11] whitespace-nowrap">
+        Available for new projects
+      </span>
+    </div>
+
+    {/* Right - Contact Info */}
+    <div className="flex items-center gap-3 sm:gap-5 text-[14px]">
+
+      {/* Email */}
+      <a
+        href="mailto:info@webmashlabs.com"
+        aria-label="Email WebMash Labs"
+        className="flex items-center gap-2 [#070A11] hover:text-[#070A11] transition-colors duration-200"
+      >
+        <Mail className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-blue-400 shrink-0" />
+
+        <span className="hidden sm:inline">
+          info@webmashlabs.com
+        </span>
+
+        <span className="sm:hidden font-medium">
+          Email us
+        </span>
+      </a>
+
+      {/* Divider */}
+      <span className="hidden sm:block h-4 w-px bg-[#070A11]" />
+
+      {/* Response Time */}
+      <span className="hidden sm:flex items-center gap-1.5 text-[#070A11]">
+        <span>Response:</span>
+        <span className="text-[#070A11] font-medium">
+          Within 24 hours
+        </span>
+      </span>
+
+      {/* Divider */}
+      <span className="hidden lg:block h-4 w-px bg-[#070A11]" />
+
+      {/* Tagline */}
+      <span className="hidden lg:block text-[#070A11] font-medium">
+        Web & Digital Engineering
+      </span>
+
+    </div>
+  </div>
+</div>
+
       <nav
         ref={navRef}
         onMouseMove={handleMouseMove}
-        className="fixed top-0 left-0 w-full z-[100] transition-all duration-500 bg-[#0B0F19]/85 backdrop-blur-[24px] border-b border-white/[0.08] shadow-[0_20px_40px_rgba(0,0,0,0.4)]"
+        className="fixed top-[44px] left-0 w-full z-[100] transition-all duration-500 bg-[#0B0F19]/85 backdrop-blur-[24px] border-b border-white/[0.08] shadow-[0_20px_40px_rgba(0,0,0,0.4)]"
       >
         {/* Ambient Mouse Light Follower */}
         <div 
@@ -387,14 +446,14 @@ export default function Navbar() {
       </div>
 
       {/* Mobile Navigation Header */}
-      <div className="max-w-[1400px] mx-auto px-[34px] py-[10px] lg:hidden flex justify-between items-center h-[68px] relative z-20">
+      <div className="max-w-[1400px] mx-auto px-5 sm:px-8 py-[10px] lg:hidden flex justify-between items-center h-[76px] relative z-20">
         <Link href="/" className="flex items-center focus:outline-none">
           <Image
             src="/WMLogo_Mobile.png"
             alt="WebMash Labs Logo"
             width={180}
             height={90}
-            className="h-[90px] w-auto object-contain object-left"
+            className="h-[82px] w-auto object-contain object-left"
             priority
           />
         </Link>

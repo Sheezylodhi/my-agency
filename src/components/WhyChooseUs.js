@@ -3,9 +3,6 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
-// ============================================================================
-// DATA ARCHITECTURE (PURE BUSINESS VALUE PILLARS)
-// ============================================================================
 
 const TRUST_PILLARS = [
   {
@@ -18,7 +15,7 @@ const TRUST_PILLARS = [
     renderVisual: () => (
       <div className="space-y-6">
         <div className="flex justify-between items-center border-b border-slate-100 pb-4 text-xs font-mono text-slate-400">
-          <span>STRATEGY SESSION // 01</span>
+          <span>STRATEGY SESSION / 01</span>
           <span className="text-blue-600 font-semibold">Discovery &amp; Alignment</span>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -50,7 +47,7 @@ const TRUST_PILLARS = [
     renderVisual: () => (
       <div className="space-y-6">
         <div className="flex justify-between items-center border-b border-slate-100 pb-4 text-xs font-mono text-slate-400">
-          <span>BRAND PERCEPTION // 02</span>
+          <span>BRAND PERCEPTION / 02</span>
           <span className="text-blue-600 font-semibold">Credibility Elevation</span>
         </div>
         <div className="p-6 rounded-2xl bg-slate-900 text-white space-y-4 shadow-xl">
@@ -78,7 +75,7 @@ const TRUST_PILLARS = [
     renderVisual: () => (
       <div className="space-y-6">
         <div className="flex justify-between items-center border-b border-slate-100 pb-4 text-xs font-mono text-slate-400">
-          <span>GROWTH ENGINE // 03</span>
+          <span>GROWTH ENGINE / 03</span>
           <span className="text-blue-600 font-semibold">Enquiry &amp; Conversion Focus</span>
         </div>
         <div className="grid grid-cols-3 gap-3">
@@ -111,7 +108,7 @@ const TRUST_PILLARS = [
     renderVisual: () => (
       <div className="space-y-6">
         <div className="flex justify-between items-center border-b border-slate-100 pb-4 text-xs font-mono text-slate-400">
-          <span>PARTNERSHIP // 04</span>
+          <span>PARTNERSHIP / 04</span>
           <span className="text-blue-600 font-semibold">Continuous Collaboration</span>
         </div>
         <div className="space-y-3">
@@ -184,7 +181,7 @@ export function WhyChooseUs() {
                     : "bg-white text-slate-600 border border-slate-200"
                 }`}
               >
-                {pillar.number} // {pillar.tag}
+                {pillar.number} / {pillar.tag}
               </button>
             );
           })}
@@ -214,7 +211,7 @@ export function WhyChooseUs() {
 
                   <div className="space-y-2 pl-3">
                     <span className={`font-mono text-xs font-bold ${isActive ? "text-blue-600" : "text-slate-400"}`}>
-                      {pillar.number} // {pillar.tag}
+                      {pillar.number} / {pillar.tag}
                     </span>
                     <h3 className={`text-xl font-bold tracking-tight transition-colors duration-300 ${isActive ? "text-slate-950" : "text-slate-700"}`}>
                       {pillar.headline}
@@ -231,7 +228,7 @@ export function WhyChooseUs() {
             {/* MOBILE ACTIVE PILLAR HEADER & DESCRIPTION */}
             <div className="block lg:hidden space-y-4 bg-white p-8 rounded-3xl border border-slate-200 shadow-sm">
               <span className="font-mono text-xs font-bold text-blue-600 tracking-widest block">
-                {activePillar.number} // {activePillar.tag}
+                {activePillar.number} / {activePillar.tag}
               </span>
               <h3 className="text-2xl font-bold text-slate-950 tracking-tight">
                 {activePillar.headline}
