@@ -2,16 +2,17 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import Head from "next/head";
 import { motion, AnimatePresence } from "framer-motion";
-import { 
-  ArrowRight, 
-  ArrowUpRight, 
-  CheckCircle2, 
-  AlertCircle, 
-  ChevronDown, 
-  Mail, 
-  MapPin, 
-  Clock 
+import {
+  ArrowRight,
+  ArrowUpRight,
+  CheckCircle2,
+  AlertCircle,
+  ChevronDown,
+  Mail,
+  MapPin,
+  Clock
 } from "lucide-react";
 
 // ==========================================
@@ -114,6 +115,100 @@ export default function ContactPage() {
   };
 
   return (
+
+    <>
+     <Head>
+      {/* ========================================== */}
+      {/* SEO — PAGE TITLE */}
+      {/* ========================================== */}
+      <title>
+        Contact WebMash Labs | Start Your Project
+      </title>
+
+      {/* ========================================== */}
+      {/* SEO — META DESCRIPTION */}
+      {/* ========================================== */}
+      <meta
+        name="description"
+        content="Start a project with WebMash Labs for custom websites, web applications, eCommerce platforms, business systems, UI/UX design, and AI automation. Tell us what you're building and let's discuss the right solution."
+      />
+
+      {/* ========================================== */}
+      {/* CANONICAL URL */}
+      {/* ========================================== */}
+      <link
+        rel="canonical"
+        href="https://www.webmashlabs.com/contact"
+      />
+
+      {/* ========================================== */}
+      {/* ROBOTS */}
+      {/* ========================================== */}
+      <meta
+        name="robots"
+        content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      />
+
+      {/* ========================================== */}
+      {/* OPEN GRAPH / FACEBOOK / LINKEDIN */}
+      {/* ========================================== */}
+      <meta
+        property="og:type"
+        content="website"
+      />
+
+      <meta
+        property="og:title"
+        content="Contact WebMash Labs | Start Your Project"
+      />
+
+      <meta
+        property="og:description"
+        content="Start a project with WebMash Labs for custom websites, web applications, eCommerce platforms, business systems, UI/UX design, and AI automation."
+      />
+
+      <meta
+        property="og:url"
+        content="https://www.webmashlabs.com/contact"
+      />
+
+      <meta
+        property="og:site_name"
+        content="WebMash Labs"
+      />
+
+      <meta
+        property="og:locale"
+        content="en_US"
+      />
+
+      {/* ========================================== */}
+      {/* TWITTER / X */}
+      {/* ========================================== */}
+      <meta
+        name="twitter:card"
+        content="summary_large_image"
+      />
+
+      <meta
+        name="twitter:title"
+        content="Contact WebMash Labs | Start Your Project"
+      />
+
+      <meta
+        name="twitter:description"
+        content="Start a project with WebMash Labs for custom websites, web applications, eCommerce platforms, business systems, UI/UX design, and AI automation."
+      />
+
+      {/* ========================================== */}
+      {/* THEME */}
+      {/* ========================================== */}
+      <meta
+        name="theme-color"
+        content="#05070B"
+      />
+    </Head>
+  
     <main className="bg-[#FFFFFF] min-h-screen selection:bg-blue-600 selection:text-white text-[#0A0A0A] font-sans">
       
       {/* ========================================== */}
@@ -571,5 +666,6 @@ export default function ContactPage() {
       </section>
 
     </main>
+      </>
   );
 }

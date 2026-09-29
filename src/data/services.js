@@ -16,7 +16,7 @@ export const SERVICES = {
     "Custom website development services for US businesses. Build fast, scalable, SEO-ready websites with Next.js, React, custom integrations, and conversion-focused UX.",
 
   canonical:
-    "https://webmashlabs.com/services/web-design-development",
+    "https://www.webmashlabs.com/services/web-design-development",
 
   primaryKeyword: "custom website development",
 
@@ -341,19 +341,19 @@ export const SERVICES = {
   relatedIndustries: [
     {
       name: "SaaS & Technology",
-      slug: "saas-technology"
+      slug: "saasTechnology"
     },
     {
       name: "Professional Services",
-      slug: "professional-services"
+      slug: "professional_services"
     },
     {
       name: "B2B & Wholesale",
-      slug: "b2b-wholesale"
+      slug: "b2b_wholesale"
     },
     {
       name: "eCommerce & Retail",
-      slug: "ecommerce-retail"
+      slug: "ecommerceRetail"
     },
     {
       name: "Healthcare",
@@ -361,7 +361,7 @@ export const SERVICES = {
     },
     {
       name: "Finance & FinTech",
-      slug: "finance-fintech"
+      slug: "financeFintech"
     }
   ],
 
@@ -416,7 +416,7 @@ export const SERVICES = {
     "Custom web application development services for US businesses. Build scalable SaaS platforms, dashboards, portals, internal tools, and secure API-driven applications with modern full-stack engineering.",
 
   canonical:
-    "https://webmashlabs.com/services/web-applications",
+    "https://www.webmashlabs.com/services/web-applications",
 
   primaryKeyword: "custom web application development",
 
@@ -870,19 +870,19 @@ export const SERVICES = {
   relatedIndustries: [
     {
       name: "SaaS & Technology",
-      slug: "saas-technology"
+      slug: "saasTechnology"
     },
     {
       name: "B2B & Wholesale",
-      slug: "b2b-wholesale"
+      slug: "b2b_wholesale"
     },
     {
       name: "Professional Services",
-      slug: "professional-services"
+      slug: "professional_services"
     },
     {
       name: "Finance & FinTech",
-      slug: "finance-fintech"
+      slug: "financeFintech"
     },
     {
       name: "Healthcare",
@@ -894,7 +894,7 @@ export const SERVICES = {
     },
     {
       name: "Logistics & Transportation",
-      slug: "logistics-transportation"
+      slug: "logistics_transportation"
     }
   ],
 
@@ -962,7 +962,7 @@ export const SERVICES = {
     "UI/UX design services for US SaaS, B2B and digital product teams. Design intuitive user journeys, dashboards, prototypes, responsive interfaces and scalable design systems.",
 
   canonical:
-    "https://webmashlabs.com/services/ui-ux-design",
+    "https://www.webmashlabs.com/services/ui-ux-design",
 
   primaryKeyword: "UI/UX design services",
 
@@ -1479,11 +1479,11 @@ export const SERVICES = {
   relatedIndustries: [
     {
       name: "SaaS & Technology",
-      slug: "saas-technology"
+      slug: "saasTechnology"
     },
     {
       name: "Finance & FinTech",
-      slug: "finance-fintech"
+      slug: "financeFintech"
     },
     {
       name: "Healthcare",
@@ -1491,15 +1491,15 @@ export const SERVICES = {
     },
     {
       name: "Education & EdTech",
-      slug: "education-elearning"
+      slug: "education_elearning"
     },
     {
       name: "eCommerce & Retail",
-      slug: "ecommerce-retail"
+      slug: "ecommerceRetail"
     },
     {
       name: "Professional Services",
-      slug: "professional-services"
+      slug: "professional_services"
     }
   ],
 
@@ -1581,7 +1581,7 @@ export const SERVICES = {
     "Custom mobile app development services for US startups and businesses. Build scalable iOS, Android and cross-platform apps with React Native, secure APIs, mobile UX and reliable backend architecture.",
 
   canonical:
-    "https://webmashlabs.com/services/mobile-app-development",
+    "https://www.webmashlabs.com/services/mobile-app-development",
 
   primaryKeyword: "mobile app development",
 
@@ -2060,7 +2060,7 @@ export const SERVICES = {
   relatedIndustries: [
     {
       name: "SaaS & Technology",
-      slug: "saas-technology"
+      slug: "saasTechnology"
     },
     {
       name: "Healthcare",
@@ -2068,27 +2068,27 @@ export const SERVICES = {
     },
     {
       name: "Finance & FinTech",
-      slug: "finance-fintech"
+      slug: "financeFintech"
     },
     {
       name: "Fitness & Wellness",
-      slug: "fitness-wellness"
+      slug: "fitness_wellness"
     },
     {
       name: "eCommerce & Retail",
-      slug: "ecommerce-retail"
+      slug: "ecommerceRetail"
     },
     {
       name: "Logistics & Transportation",
-      slug: "logistics-transportation"
+      slug: "logistics_transportation"
     },
     {
       name: "Education & EdTech",
-      slug: "education-elearning"
+      slug: "education_elearning"
     },
     {
       name: "Professional Services",
-      slug: "professional-services"
+      slug: "professional_services"
     }
   ],
 
@@ -2156,7 +2156,7 @@ export const SERVICES = {
     "AI automation services for US businesses. Build custom AI agents, workflow automation, RAG assistants, document processing and CRM/ERP integrations that reduce manual work.",
 
   canonical:
-    "https://webmashlabs.com/services/ai-automation",
+    "https://www.webmashlabs.com/services/ai-automation",
 
   primaryKeyword: "AI automation services",
 
@@ -2621,11 +2621,11 @@ export const SERVICES = {
   relatedIndustries: [
     {
       name: "SaaS & Technology",
-      slug: "saas-technology"
+      slug: "saasTechnology"
     },
     {
       name: "Professional Services",
-      slug: "professional-services"
+      slug: "professional_services"
     },
     {
       name: "Healthcare",
@@ -2633,15 +2633,15 @@ export const SERVICES = {
     },
     {
       name: "Finance & FinTech",
-      slug: "finance-fintech"
+      slug: "financeFintech"
     },
     {
       name: "Real Estate",
-      slug: "real-estate"
+      slug: "realEstate"
     },
     {
       name: "eCommerce & Retail",
-      slug: "ecommerce-retail"
+      slug: "ecommerceRetail"
     },
     {
       name: "Manufacturing & Industrial",
@@ -2649,7 +2649,7 @@ export const SERVICES = {
     },
     {
       name: "Logistics & Transportation",
-      slug: "logistics-transportation"
+      slug: "logistics_transportation"
     }
   ],
 
@@ -2715,7 +2715,7 @@ export const SERVICES = {
     "Custom ERP and CRM development services for US businesses. Build scalable business software for sales, customers, inventory, purchasing, finance, reporting, integrations and workflow automation.",
 
   canonical:
-    "https://webmashlabs.com/services/erp-crm",
+    "https://www.webmashlabs.com/services/erp-crm",
 
   primaryKeyword: "custom ERP CRM development",
 
@@ -3185,23 +3185,23 @@ export const SERVICES = {
     },
     {
       name: "B2B & Wholesale",
-      slug: "b2b-wholesale"
+      slug: "b2b_wholesale"
     },
     {
       name: "Logistics & Transportation",
-      slug: "logistics-transportation"
+      slug: "logistics_transportation"
     },
     {
       name: "eCommerce & Retail",
-      slug: "ecommerce-retail"
+      slug: "ecommerceRetail"
     },
     {
       name: "Finance & FinTech",
-      slug: "finance-fintech"
+      slug: "financeFintech"
     },
     {
       name: "Professional Services",
-      slug: "professional-services"
+      slug: "professional_services"
     }
   ],
 
@@ -3265,7 +3265,7 @@ export const SERVICES = {
     "eCommerce development services for US brands, retailers and B2B sellers. Build Shopify, Shopify Plus, headless and custom commerce platforms with fast checkout, integrations and scalable architecture.",
 
   canonical:
-    "https://webmashlabs.com/services/ecommerce-development",
+    "https://www.webmashlabs.com/services/ecommerce-development",
 
   primaryKeyword: "eCommerce development",
 
@@ -3808,11 +3808,11 @@ export const SERVICES = {
   relatedIndustries: [
     {
       name: "eCommerce & Retail",
-      slug: "ecommerce-retail"
+      slug: "ecommerceRetail"
     },
     {
       name: "B2B & Wholesale",
-      slug: "b2b-wholesale"
+      slug: "b2b_wholesale"
     },
     {
       name: "Manufacturing & Industrial",
@@ -3820,15 +3820,15 @@ export const SERVICES = {
     },
     {
       name: "Logistics & Transportation",
-      slug: "logistics-transportation"
+      slug: "logistics_transportation"
     },
     {
       name: "Professional Services",
-      slug: "professional-services"
+      slug: "professional_services"
     },
     {
       name: "Fitness & Wellness",
-      slug: "fitness-wellness"
+      slug: "fitness_wellness"
     }
   ],
 
@@ -3897,7 +3897,7 @@ export const SERVICES = {
     "Cloud and DevOps services for US businesses. Build secure AWS, Azure or GCP infrastructure, automate CI/CD, modernize cloud systems, and improve reliability, security and performance.",
 
   canonical:
-    "https://webmashlabs.com/services/cloud-devops",
+    "https://www.webmashlabs.com/services/cloud-devops",
 
   primaryKeyword: "cloud DevOps services",
 
@@ -4455,11 +4455,11 @@ export const SERVICES = {
   relatedIndustries: [
     {
       name: "SaaS & Technology",
-      slug: "saas-technology"
+      slug: "saasTechnology"
     },
     {
       name: "Finance & FinTech",
-      slug: "finance-fintech"
+      slug: "financeFintech"
     },
     {
       name: "Healthcare",
@@ -4467,7 +4467,7 @@ export const SERVICES = {
     },
     {
       name: "eCommerce & Retail",
-      slug: "ecommerce-retail"
+      slug: "ecommerceRetail"
     },
     {
       name: "Manufacturing & Industrial",
@@ -4475,11 +4475,11 @@ export const SERVICES = {
     },
     {
       name: "Logistics & Transportation",
-      slug: "logistics-transportation"
+      slug: "logistics_transportation"
     },
     {
       name: "B2B & Wholesale",
-      slug: "b2b-wholesale"
+      slug: "b2b_wholesale"
     }
   ],
 
@@ -4546,7 +4546,7 @@ export const SERVICES = {
     "SEO services for US businesses focused on technical SEO, content strategy, Core Web Vitals, structured data, AI search visibility, internal linking and measurable organic growth.",
 
   canonical:
-    "https://webmashlabs.com/services/seo",
+    "https://www.webmashlabs.com/services/seo",
 
   primaryKeyword: "SEO services",
 
@@ -5108,19 +5108,19 @@ export const SERVICES = {
   relatedIndustries: [
     {
       name: "SaaS & Technology",
-      slug: "saas-technology"
+      slug: "saasTechnology"
     },
     {
       name: "eCommerce & Retail",
-      slug: "ecommerce-retail"
+      slug: "ecommerceRetail"
     },
     {
       name: "Professional Services",
-      slug: "professional-services"
+      slug: "professional_services"
     },
     {
       name: "B2B & Wholesale",
-      slug: "b2b-wholesale"
+      slug: "b2b_wholesale"
     },
     {
       name: "Healthcare",
@@ -5128,15 +5128,15 @@ export const SERVICES = {
     },
     {
       name: "Finance & FinTech",
-      slug: "finance-fintech"
+      slug: "financeFintech"
     },
     {
       name: "Real Estate",
-      slug: "real-estate"
+      slug: "realEstate"
     },
     {
       name: "Construction & Engineering",
-      slug: "construction-architecture"
+      slug: "construction_architecture"
     }
   ],
 
@@ -5211,7 +5211,7 @@ export const SERVICES = {
     "Branding services for US businesses, startups and growing companies. Build a distinctive brand with strategy, positioning, logo design, visual identity, messaging and brand guidelines.",
 
   canonical:
-    "https://webmashlabs.com/services/branding",
+    "https://www.webmashlabs.com/services/branding",
 
   primaryKeyword: "branding services",
 
@@ -5752,19 +5752,19 @@ export const SERVICES = {
   relatedIndustries: [
     {
       name: "SaaS & Technology",
-      slug: "saas-technology"
+      slug: "saasTechnology"
     },
     {
       name: "Professional Services",
-      slug: "professional-services"
+      slug: "professional_services"
     },
     {
       name: "eCommerce & Retail",
-      slug: "ecommerce-retail"
+      slug: "ecommerceRetail"
     },
     {
       name: "Finance & FinTech",
-      slug: "finance-fintech"
+      slug: "financeFintech"
     },
     {
       name: "Healthcare",
@@ -5772,11 +5772,11 @@ export const SERVICES = {
     },
     {
       name: "Education & EdTech",
-      slug: "education-elearning"
+      slug: "education_elearning"
     },
     {
       name: "B2B & Wholesale",
-      slug: "b2b-wholesale"
+      slug: "b2b_wholesale"
     }
   ],
 
@@ -5845,7 +5845,7 @@ export const SERVICES = {
     "Business email setup for US companies, startups and growing teams. Configure custom domain email, Google Workspace, Microsoft 365, DNS, SPF, DKIM, DMARC, migration and deliverability.",
 
   canonical:
-    "https://webmashlabs.com/services/business-email-setup",
+    "https://www.webmashlabs.com/services/business-email-setup",
 
   primaryKeyword: "business email setup",
 
@@ -6431,19 +6431,19 @@ export const SERVICES = {
   relatedIndustries: [
     {
       name: "Professional Services",
-      slug: "professional-services"
+      slug: "professional_services"
     },
     {
       name: "SaaS & Technology",
-      slug: "saas-technology"
+      slug: "saasTechnology"
     },
     {
       name: "B2B & Wholesale",
-      slug: "b2b-wholesale"
+      slug: "b2b_wholesale"
     },
     {
       name: "Finance & FinTech",
-      slug: "finance-fintech"
+      slug: "financeFintech"
     },
     {
       name: "Healthcare",
@@ -6451,7 +6451,7 @@ export const SERVICES = {
     },
     {
       name: "eCommerce & Retail",
-      slug: "ecommerce-retail"
+      slug: "ecommerceRetail"
     }
   ],
 
@@ -6520,7 +6520,7 @@ export const SERVICES = {
     "Website maintenance services for US businesses. Keep your website secure, fast and reliable with updates, backups, monitoring, bug fixes, performance optimization and ongoing support.",
 
   canonical:
-    "https://webmashlabs.com/services/website-maintenance",
+    "https://www.webmashlabs.com/services/website-maintenance",
 
   primaryKeyword: "website maintenance services",
 
@@ -7063,19 +7063,19 @@ export const SERVICES = {
   relatedIndustries: [
     {
       name: "Professional Services",
-      slug: "professional-services"
+      slug: "professional_services"
     },
     {
       name: "SaaS & Technology",
-      slug: "saas-technology"
+      slug: "saasTechnology"
     },
     {
       name: "eCommerce & Retail",
-      slug: "ecommerce-retail"
+      slug: "ecommerceRetail"
     },
     {
       name: "B2B & Wholesale",
-      slug: "b2b-wholesale"
+      slug: "b2b_wholesale"
     },
     {
       name: "Healthcare",
@@ -7083,11 +7083,11 @@ export const SERVICES = {
     },
     {
       name: "Finance & FinTech",
-      slug: "finance-fintech"
+      slug: "financeFintech"
     },
     {
       name: "Hospitality & Travel",
-      slug: "hospitality-travel"
+      slug: "hospitality_travel"
     }
   ],
 
@@ -7156,7 +7156,7 @@ export const SERVICES = {
     "Professional web hosting setup for US businesses. Configure cloud hosting, domains, DNS, SSL, CDN, deployments, backups, security and scalable website infrastructure.",
 
   canonical:
-    "https://webmashlabs.com/services/hosting-setup",
+    "https://www.webmashlabs.com/services/hosting-setup",
 
   primaryKeyword: "web hosting setup",
 
@@ -7750,23 +7750,23 @@ export const SERVICES = {
   relatedIndustries: [
     {
       name: "SaaS & Technology",
-      slug: "saas-technology"
+      slug: "saastechnology"
     },
     {
       name: "eCommerce & Retail",
-      slug: "ecommerce-retail"
+      slug: "ecommerceRetail"
     },
     {
       name: "Professional Services",
-      slug: "professional-services"
+      slug: "professional_services"
     },
     {
       name: "B2B & Wholesale",
-      slug: "b2b-wholesale"
+      slug: "b2b_wholesale"
     },
     {
       name: "Finance & FinTech",
-      slug: "finance-fintech"
+      slug: "financeFintech"
     },
     {
       name: "Healthcare",
@@ -7774,7 +7774,7 @@ export const SERVICES = {
     },
     {
       name: "Education & EdTech",
-      slug: "education-elearning"
+      slug: "education_elearning"
     }
   ],
 
@@ -7849,7 +7849,7 @@ export const SERVICES = {
     "Professional API integration services for businesses worldwide. Integrate REST APIs, GraphQL, payment gateways, CRMs, SaaS platforms, AI APIs, automation systems and custom software securely and reliably.",
 
   canonical:
-    "https://webmashlabs.com/services/api-integration",
+    "https://www.webmashlabs.com/services/api-integration",
 
   primaryKeyword: "API integration services",
 
@@ -8516,19 +8516,19 @@ export const SERVICES = {
   relatedIndustries: [
     {
       name: "SaaS & Technology",
-      slug: "saas-technology"
+      slug: "saasTechnology"
     },
     {
       name: "eCommerce & Retail",
-      slug: "ecommerce-retail"
+      slug: "ecommerceRetail"
     },
     {
       name: "B2B & Wholesale",
-      slug: "b2b-wholesale"
+      slug: "b2b_wholesale"
     },
     {
       name: "Finance & FinTech",
-      slug: "finance-fintech"
+      slug: "financeFintech"
     },
     {
       name: "Healthcare",
@@ -8536,11 +8536,11 @@ export const SERVICES = {
     },
     {
       name: "Professional Services",
-      slug: "professional-services"
+      slug: "professional_services"
     },
     {
       name: "Logistics & Transportation",
-      slug: "logistics-transportation"
+      slug: "logistics_transportation"
     }
   ],
 

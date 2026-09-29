@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import Head from "next/head";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   ArrowRight,
@@ -446,6 +447,98 @@ export default function WorkPage() {
   const featuredProject = PROJECTS.find(p => p.featured);
 
   return (
+     <>
+    <Head>
+      {/* ========================================== */}
+      {/* SEO — PAGE TITLE */}
+      {/* ========================================== */}
+      <title>
+        Our Work | Web Design, Web Apps & Digital Products | WebMash Labs
+      </title>
+
+      {/* ========================================== */}
+      {/* SEO — META DESCRIPTION */}
+      {/* ========================================== */}
+      <meta
+        name="description"
+        content="Explore selected work by WebMash Labs, including high-performance websites, web applications, eCommerce platforms, business systems, and AI-powered digital products."
+      />
+
+      {/* ========================================== */}
+      {/* CANONICAL */}
+      {/* ========================================== */}
+      <link
+        rel="canonical"
+        href="https://www.webmashlabs.com/work"
+      />
+
+      {/* ========================================== */}
+      {/* ROBOTS */}
+      {/* ========================================== */}
+      <meta
+        name="robots"
+        content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      />
+
+      {/* ========================================== */}
+      {/* OPEN GRAPH */}
+      {/* ========================================== */}
+      <meta
+        property="og:type"
+        content="website"
+      />
+
+      <meta
+        property="og:title"
+        content="Our Work | Web Design, Web Apps & Digital Products | WebMash Labs"
+      />
+
+      <meta
+        property="og:description"
+        content="Explore selected websites, web applications, eCommerce platforms, business systems, and AI-powered digital products built by WebMash Labs."
+      />
+
+      <meta
+        property="og:url"
+        content="https://www.webmashlabs.com/work"
+      />
+
+      <meta
+        property="og:site_name"
+        content="WebMash Labs"
+      />
+
+      <meta
+        property="og:locale"
+        content="en_US"
+      />
+
+      {/* ========================================== */}
+      {/* TWITTER / X */}
+      {/* ========================================== */}
+      <meta
+        name="twitter:card"
+        content="summary_large_image"
+      />
+
+      <meta
+        name="twitter:title"
+        content="Our Work | Web Design, Web Apps & Digital Products | WebMash Labs"
+      />
+
+      <meta
+        name="twitter:description"
+        content="Explore selected websites, web applications, eCommerce platforms, business systems, and AI-powered digital products built by WebMash Labs."
+      />
+
+      {/* ========================================== */}
+      {/* THEME COLOR */}
+      {/* ========================================== */}
+      <meta
+        name="theme-color"
+        content="#05070B"
+      />
+    </Head>
     <div className="min-h-screen bg-[#F5F3EF] text-[#0A0A0A] font-sans selection:bg-blue-600 selection:text-white">
       
       {/* ==========================================
@@ -909,5 +1002,6 @@ export default function WorkPage() {
       </section>
 
     </div>
+    </>
   );
 }

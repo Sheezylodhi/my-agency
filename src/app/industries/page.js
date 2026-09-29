@@ -34,7 +34,7 @@ export const metadata = {
   title: "Industry-Specific Web Development & Digital Solutions | WebMash Labs",
   description: "Discover bespoke web development, custom software, portals, and UI/UX design tailored to the unique operational workflows of industries worldwide.",
   alternates: {
-    canonical: "https://webmashlabs.com/industries"
+    canonical: "https://www.webmashlabs.com/industries"
   },
   robots: {
     index: true,
