@@ -186,6 +186,349 @@ const CASE_STUDIES = {
   }
 
 },
+
+"rebels-jacket": {
+
+  id: 10,
+  number: "10",
+  slug: "rebels-jacket",
+
+  title: "Rebels Jacket",
+
+  category: "Fashion E-Commerce / Online Store",
+
+  industry: "Fashion & Apparel",
+
+  summary:
+    "A premium fashion eCommerce store developed for Rebels Jacket, bringing its jacket collections online through a refined storefront, organized product presentation, and a smooth shopping experience built around WordPress and WooCommerce.",
+
+  statement:
+    "Creating a premium online shopping experience for a fashion brand, with a strong visual identity, clear product discovery, and a straightforward journey from browsing jackets to completing an order.",
+
+  challenge:
+    "Rebels Jacket needed an online store that could present its jacket collection in a more professional and organized way. The goal was to move beyond a basic product listing and create a shopping experience that reflects the brand's identity while making it easy for customers to explore different jackets, view product details, and place orders. The store also needed a flexible structure that could support a large product catalog without making navigation or the shopping process feel complicated. The challenge was to bring together visual presentation, product organization, mobile usability, and a reliable checkout experience within one cohesive eCommerce website.",
+
+  approach: [
+
+    {
+      num: "01",
+      title: "Strategy",
+      desc:
+        "Planned the store around the needs of a fashion eCommerce business, focusing on jacket collections, product discovery, clear shopping journeys, and an online presence that reflects the brand's premium positioning."
+    },
+
+    {
+      num: "02",
+      title: "UX / Architecture",
+      desc:
+        "Structured the storefront around clear navigation, product collections, individual product pages, shopping cart functionality, and checkout. The layout was planned to help customers find and explore products without unnecessary steps."
+    },
+
+    {
+      num: "03",
+      title: "Design",
+      desc:
+        "Developed a luxury-inspired visual direction using black, antique gold, and warm ivory tones. Refined typography, spacious layouts, product-focused sections, and carefully balanced colors give the store a distinctive fashion identity."
+    },
+
+    {
+      num: "04",
+      title: "Engineering",
+      desc:
+        "Developed the eCommerce website using WordPress, WooCommerce, and the Blocksy theme. Customized the storefront experience and integrated the essential shopping functionality, including product presentation, cart interactions, and checkout."
+    },
+
+    {
+      num: "05",
+      title: "Optimization",
+      desc:
+        "Refined the website for desktop, tablet, and mobile screens, with attention to product image presentation, navigation, page layouts, and the overall shopping journey. Structured the store to provide a consistent experience across devices."
+    }
+
+  ],
+
+  features: [
+
+    "Premium fashion eCommerce storefront",
+
+    "Luxury-inspired black and gold visual identity",
+
+    "Jacket-focused product catalog",
+
+    "Organized product collections and categories",
+
+    "Individual product detail pages",
+
+    "Product image galleries and visual presentation",
+
+    "WooCommerce shopping cart functionality",
+
+    "Streamlined online checkout experience",
+
+    "Responsive layouts for desktop, tablet, and mobile",
+
+    "Clear navigation and product discovery",
+
+    "Consistent brand styling across store pages",
+
+    "WordPress content and store management",
+
+    "Flexible foundation for expanding product collections",
+
+    "SEO-friendly page structure and product presentation"
+
+  ],
+
+  designDirection:
+    "The design was built around a premium fashion identity rather than the appearance of a typical ready-made online store. A deep black foundation, antique gold accents, and warm ivory tones create a refined look that complements the jacket collections. Typography, spacing, product imagery, and section layouts were carefully balanced to keep the products at the center of attention. The overall experience feels bold and premium while keeping navigation, product browsing, and shopping actions simple and familiar.",
+
+  engineering: {
+
+    overview:
+      "Rebels Jacket was developed as a WordPress and WooCommerce eCommerce website, combining a customized storefront with the core functionality required to present products and support online shopping.",
+
+    platform:
+      "WordPress provides the website's content management foundation, making it possible to manage store pages and maintain the brand's online presence through an established content management system.",
+
+    ecommerce:
+      "WooCommerce powers the online store, providing the underlying product catalog, shopping cart, checkout, and order processing functionality required for an eCommerce shopping journey.",
+
+    theme:
+      "The Blocksy theme was used as the design foundation and customized to match the brand's premium visual direction. Store layouts, styling, and page presentation were aligned with the black, gold, and ivory color palette.",
+
+    storefront:
+      "The customer-facing storefront was structured around jacket collections, clear product presentation, intuitive navigation, and accessible shopping actions, helping visitors move naturally from browsing to product selection.",
+
+    productExperience:
+      "Product pages were organized to present jacket imagery and product information clearly. The layouts were designed to make individual products easier to explore and compare before adding them to the shopping cart.",
+
+    checkout:
+      "The WooCommerce shopping journey connects product selection with cart functionality and checkout, giving customers a clear route to complete their purchases.",
+
+    responsiveDesign:
+      "Responsive styling and flexible page layouts help maintain a consistent shopping experience across desktop computers, tablets, and mobile devices.",
+
+    seo:
+      "The website structure and product presentation were organized with search visibility in mind, supporting descriptive page content, clear navigation, and a more accessible product discovery experience."
+
+  },
+
+  outcome:
+    "The result is a premium WordPress and WooCommerce fashion store that gives Rebels Jacket a dedicated online shopping presence. The website brings its jacket collections together in an organized storefront, combines a distinctive visual identity with practical shopping functionality, and provides customers with a straightforward experience from product discovery to checkout. The store also gives the business a flexible foundation for managing and expanding its online product range.",
+
+  technologies: [
+    "WordPress",
+    "WooCommerce",
+    "Blocksy",
+    "PHP",
+    "MySQL",
+    "HTML5",
+    "CSS3",
+    "JavaScript"
+  ],
+
+  services: [
+    "E-Commerce Strategy",
+    "UI/UX Design",
+    "WordPress Development",
+    "WooCommerce Integration",
+    "Storefront Customization",
+    "Product Page Design",
+    "Shopping Cart & Checkout",
+    "Responsive Web Design",
+    "SEO"
+  ],
+
+  image: "/rebels-jacket.jpg",
+
+  imageAlt:
+    "Rebels Jacket premium fashion eCommerce website developed with WordPress and WooCommerce",
+
+  liveUrl: "https://rebelsjacket.com",
+
+  nextProject: {
+    slug: "sajid-azeem-textile",
+    title: "Sajid Azeem Textile",
+    number: "11",
+    category: "Corporate Website / Textile Manufacturing"
+  }
+
+},
+
+"sajid-azeem-textile": {
+
+  id: 11,
+  number: "11",
+  slug: "sajid-azeem-textile",
+
+  title: "Sajid Azeem Textile",
+
+  category: "Corporate Website / Textile Manufacturing",
+
+  industry: "Textile & Manufacturing",
+
+  summary:
+    "A professional corporate website developed for Sajid Azeem Textile, showcasing its textile manufacturing business, bath towels, face towels, and product offerings through a clean and organized digital presence.",
+
+  statement:
+    "Giving a textile manufacturing business a professional online presence that clearly presents its products, manufacturing capabilities, and company information while making it easier for potential customers to get in touch.",
+
+  challenge:
+    "Sajid Azeem Textile needed a professional website to introduce its business and present its textile products to a wider audience. Without a well-structured digital presence, potential customers had limited ways to explore the company's products, understand its manufacturing capabilities, and find relevant business information. The website needed to communicate what the company manufactures, give bath towels and face towels proper visibility, and present its business information in a clear and trustworthy way. The challenge was to create a polished corporate experience without making the website unnecessarily complicated or turning it into an online store.",
+
+  approach: [
+
+    {
+      num: "01",
+      title: "Strategy",
+      desc:
+        "Planned the website around the company's textile manufacturing identity, with clear sections for company information, manufacturing capabilities, product categories, and customer inquiries."
+    },
+
+    {
+      num: "02",
+      title: "UX / Architecture",
+      desc:
+        "Organized the website into straightforward sections covering Home, About Us, Manufacturing, Products, and Contact Us. The structure helps visitors understand the business, explore its towel products, and find the right way to make an inquiry."
+    },
+
+    {
+      num: "03",
+      title: "Design",
+      desc:
+        "Created a professional visual direction using deep green, warm gold, and light neutral backgrounds. The design focuses on clear typography, structured content, product presentation, and a consistent corporate identity suited to a textile manufacturing business."
+    },
+
+    {
+      num: "04",
+      title: "Engineering",
+      desc:
+        "Built the corporate website on WordPress using the Gutenberg editor and Spectra. The implementation combines structured content sections, reusable page layouts, responsive styling, and a contact form to support the company's online presence."
+    },
+
+    {
+      num: "05",
+      title: "Optimization",
+      desc:
+        "Refined the website for desktop, tablet, and mobile screens, paying attention to content readability, section spacing, product presentation, navigation, and contact accessibility. The content structure was also planned to support search-friendly company and product information."
+    }
+
+  ],
+
+  features: [
+
+    "Professional textile manufacturing company website",
+
+    "Dedicated company introduction and About Us section",
+
+    "Textile manufacturing capabilities showcase",
+
+    "Bath towel product presentation",
+
+    "Face towel product presentation",
+
+    "Organized product and manufacturing sections",
+
+    "Custom corporate visual identity",
+
+    "Deep green and gold design direction",
+
+    "Structured business information and content",
+
+    "Contact page for business inquiries",
+
+    "Integrated contact form",
+
+    "Clear website navigation",
+
+    "Responsive layouts for desktop, tablet, and mobile",
+
+    "WordPress-based content management",
+
+    "SEO-friendly content and page structure"
+
+  ],
+
+  designDirection:
+    "The visual direction was designed to reflect the professionalism and reliability expected from a textile manufacturing company. Deep green provides the foundation for the brand's identity, while warm gold accents add a refined touch. Light neutral backgrounds keep the content easy to read and allow product imagery to stand out. Rather than relying on a generic factory-style layout, the website uses carefully structured sections, clear product categories, and a balanced presentation of company and manufacturing information. The result is a clean corporate experience that feels professional without becoming difficult to navigate.",
+
+  engineering: {
+
+    overview:
+      "Sajid Azeem Textile was developed as a WordPress corporate website focused on presenting the company's manufacturing business, product range, and contact information through a manageable and responsive content structure.",
+
+    platform:
+      "WordPress provides the main content management foundation, allowing the business website to be maintained and updated without requiring a custom-built content management system.",
+
+    pageArchitecture:
+      "The website is organized into five main sections: Home, About Us, Manufacturing, Products, and Contact Us. Each page has a clear purpose, helping visitors move from understanding the company to exploring its products and contacting the business.",
+
+    editor:
+      "The website was built using the native WordPress Gutenberg block editor, allowing page content and layouts to be organized through reusable content blocks and structured sections.",
+
+    spectra:
+      "Spectra was used alongside Gutenberg to build and style the website's content sections and layouts, providing flexibility in arranging corporate information, product presentations, and visual elements.",
+
+    productShowcase:
+      "The product sections were designed to give bath towels and face towels clear visibility. Product-focused layouts help visitors understand the company's offerings without adding unnecessary eCommerce functionality.",
+
+    manufacturing:
+      "Dedicated manufacturing content presents the company's textile manufacturing identity and business capabilities in a structured way, giving visitors a better understanding of the business behind the products.",
+
+    contact:
+      "The contact section and integrated inquiry form provide visitors with a direct way to reach the business for questions and potential business opportunities.",
+
+    responsiveDesign:
+      "Responsive layouts and styling help the website maintain readable content, consistent spacing, and accessible navigation across desktop, tablet, and mobile devices.",
+
+    seo:
+      "The content architecture was organized around the company's textile manufacturing services and product categories, supporting descriptive page content, clear headings, and search-friendly information about bath towels, face towels, and textile manufacturing."
+
+  },
+
+  outcome:
+    "The result is a professional WordPress corporate website that gives Sajid Azeem Textile a clear and organized digital presence. The website introduces the company, presents its textile manufacturing capabilities, and gives bath towels and face towels dedicated visibility through structured product sections. With Gutenberg and Spectra providing a manageable content foundation, the business has a practical way to maintain its online information and connect with potential customers through its contact page.",
+
+  technologies: [
+    "WordPress",
+    "Gutenberg",
+    "Spectra",
+    "PHP",
+    "MySQL",
+    "HTML5",
+    "CSS3",
+    "JavaScript"
+  ],
+
+  services: [
+    "Corporate Website Strategy",
+    "UI/UX Design",
+    "WordPress Development",
+    "Gutenberg Implementation",
+    "Spectra Integration",
+    "Textile Product Showcase",
+    "Manufacturing Content Presentation",
+    "Contact Form Integration",
+    "Responsive Web Design",
+    "SEO"
+  ],
+
+  image: "/sajid-azeem-textile.jpg",
+
+  imageAlt:
+    "Sajid Azeem Textile corporate website showcasing bath towels, face towels, and textile manufacturing",
+
+  liveUrl: "https://sajidazeemtextile.com",
+
+  nextProject: {
+    slug: "zs-digitizing",
+    title: "ZS Digitizing",
+    number: "01",
+    category: "Embroidery Digitizing / Client Platform"
+  }
+
+},
+
  "seedra-store": {
   id: 5,
   number: "05",

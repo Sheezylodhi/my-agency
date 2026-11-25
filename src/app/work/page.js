@@ -106,6 +106,107 @@ const PROJECTS = [
 
   liveUrl: null
 },
+
+{
+  id: 10,
+  number: "10",
+  slug: "rebels-jacket",
+  title: "Rebels Jacket",
+  category: "E-Commerce / Fashion Store",
+  filterCategory: "Commerce",
+  industry: "Fashion & Apparel",
+
+  description:
+    "A premium fashion eCommerce website developed for Rebels Jacket, delivering an elegant online shopping experience with organized jacket collections, detailed product pages, and a seamless purchasing journey.",
+
+  longDescription:
+    "Rebels Jacket is a custom-designed fashion eCommerce store built on WordPress and WooCommerce. The platform features a premium storefront, structured jacket collections, detailed product pages, shopping cart functionality, and a streamlined checkout experience. Designed with a luxury-inspired visual identity, the website combines responsive layouts, intuitive navigation, and an organized product catalog to help customers discover and purchase fashion jackets across devices.",
+
+  services: [
+    "E-Commerce Website Development",
+    "WordPress Development",
+    "WooCommerce Integration",
+    "UI/UX Design",
+    "Product Catalog Structure",
+    "Shopping Cart & Checkout",
+    "Responsive Design",
+    "SEO-Friendly Website Structure"
+  ],
+
+  technologies: [
+    "WordPress",
+    "WooCommerce",
+    "PHP",
+    "MySQL",
+    "HTML5",
+    "CSS3",
+    "JavaScript"
+  ],
+
+  featured: false,
+  theme: "dark",
+  layout: "split-right",
+
+  image: "/rebels-jacket.jpg",
+
+  imageAlt:
+    "Rebels Jacket premium fashion eCommerce website built with WordPress and WooCommerce",
+
+  caseStudyHref: "/work/rebels-jacket",
+
+  liveUrl: "https://rebelsjacket.com"
+},
+{
+  id: 11,
+  number: "11",
+  slug: "sajid-azeem-textile",
+  title: "Sajid Azeem Textile",
+  category: "Corporate Website / Textile Manufacturing",
+  filterCategory: "Websites",
+  industry: "Textile Manufacturing",
+
+  description:
+    "A professional textile manufacturing website developed to showcase Sajid Azeem Textile's manufacturing capabilities, towel products, and business offerings through a modern corporate digital presence.",
+
+  longDescription:
+    "Sajid Azeem Textile is a WordPress-powered corporate website developed for a textile manufacturing business specializing in bath towels and face towels. The website presents the company's manufacturing capabilities, product categories, and business information through a clean, professional interface. Built with the WordPress Gutenberg editor and Spectra, the platform provides responsive layouts, structured content sections, and an easy-to-manage content experience, helping the business establish its online presence and connect with potential customers.",
+
+  services: [
+    "Corporate Website Development",
+    "WordPress Development",
+    "UI/UX Design",
+    "Gutenberg & Spectra Implementation",
+    "Textile Product Showcase",
+    "Responsive Web Design",
+    "Contact Form Integration",
+    "SEO-Friendly Content Structure"
+  ],
+
+  technologies: [
+    "WordPress",
+    "Gutenberg",
+    "Spectra",
+    "PHP",
+    "MySQL",
+    "HTML5",
+    "CSS3",
+    "JavaScript"
+  ],
+
+  featured: false,
+  theme: "light",
+  layout: "split-left",
+
+  image: "/sajid-azeem-textile.jpg",
+
+  imageAlt:
+    "Sajid Azeem Textile corporate website showcasing textile manufacturing and towel products",
+
+  caseStudyHref: "/work/sajid-azeem-textile",
+
+  liveUrl: "https://sajidazeemtextile.com"
+},
+
 {
   id: 3,
   number: "03",
