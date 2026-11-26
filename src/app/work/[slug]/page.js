@@ -171,7 +171,7 @@ const CASE_STUDIES = {
     "SEO"
   ],
 
-  image: "/zs-digitizing.png",
+  image: "/zs-digitizing.jpg",
 
   imageAlt:
     "ZS Digitizing embroidery digitizing services website, client portal and admin dashboard",

@@ -52,7 +52,7 @@ const PROJECTS = [
   theme: "dark",
   layout: "featured-large",
   
-  image: "/zs-digitizing.png",
+  image: "/zs-digitizing.jpg",
   imageAlt:
     "ZS Digitizing professional embroidery digitizing services website and digital platform showcase",
   
